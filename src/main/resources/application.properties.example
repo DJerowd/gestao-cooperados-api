@@ -1,0 +1,9 @@
+# Configuração do Banco de Dados PostgreSQL
+spring.datasource.url=jdbc:postgresql://localhost:5432/gestao_cooperados_db
+spring.datasource.username=seu_usuario_aqui
+spring.datasource.password=sua_senha_aqui
+
+# Configuração do Hibernate
+spring.jpa.hibernate.ddl-auto=update
+spring.jpa.show-sql=true
+spring.jpa.properties.hibernate.format_sql=true
